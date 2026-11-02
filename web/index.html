@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>小队看板</title>
+  <link rel="stylesheet" href="/web/styles.css">
+  <script src="/vendor/sortable-lite.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <strong class="brand">小队看板</strong>
+    <form id="new-task"><input name="title" placeholder="新任务，回车添加" autocomplete="off"></form>
+    <input id="search" type="search" placeholder="搜索任务" autocomplete="off">
+    <label class="toggle"><input id="show-trash" type="checkbox"> 显示回收站</label>
+    <a class="export" href="/api/export.csv">导出 CSV</a>
+    <select id="who" aria-label="我是"></select>
+  </header>
+  <main id="board" class="board"></main>
+  <aside id="drawer" class="drawer" hidden></aside>
+  <script type="module" src="/web/app.mjs"></script>
+</body>
+</html>

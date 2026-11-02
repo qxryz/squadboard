@@ -1,0 +1,1794 @@
+{
+  "tasks": [
+    {
+      "id": "9928b4b1-0206-4b42-839d-0879b05cd7c7",
+      "title": "登录页在 Safari 上样式错乱",
+      "description": "复现步骤：\n1. 打开页面\n2. 点击按钮\n\n期望：正常显示。",
+      "status": "done",
+      "assignee": null,
+      "due": "2026-11-23",
+      "attachments": [
+        {
+          "name": "safari-截图.png",
+          "size": 68
+        }
+      ],
+      "createdBy": "u3",
+      "createdAt": "2026-11-03T09:00:00.000Z",
+      "updatedAt": "2026-11-04T02:00:00.000Z",
+      "deletedAt": null
+    },
+    {
+      "id": "fa873dc0-0c9f-42c5-88a8-d992044b98fc",
+      "title": "修复 C++ 编译警告",
+      "description": "Blocked by the infra ticket.",
+      "status": "doing",
+      "assignee": "u1",
+      "due": "2026-12-14",
+      "attachments": [],
+      "createdBy": "u3",
+      "createdAt": "2026-11-05T19:00:00.000Z",
+      "updatedAt": "2026-11-06T09:00:00.000Z",
+      "deletedAt": null
+    },
+    {
+      "id": "fa49ffd7-8c55-4a04-8b43-1dbacf32a93e",
+      "title": "支付回调偶发超时",
+      "description": "See the linked thread for details.",
+      "status": "review",
+      "assignee": "u2",
+      "due": null,
+      "attachments": [],
+      "createdBy": "u4",
+      "createdAt": "2026-11-26T04:00:00.000Z",
+      "updatedAt": "2026-11-26T12:00:00.000Z",
+      "deletedAt": null
+    },
+    {
+      "id": "00b50545-548c-4a63-89c8-2300b8cca675",
+      "title": "首页加载慢，排查首屏请求",
+      "description": "优先级不高，排在下个迭代。",
+      "status": "done",
+      "assignee": "u3",
+      "due": "2026-11-20",
+      "attachments": [
+        {
+          "name": "trace.txt",
+          "size": 61
+        }
+      ],
+      "createdBy": "u1",
+      "createdAt": "2026-11-10T16:00:00.000Z",
+      "updatedAt": "2026-11-11T05:00:00.000Z",
+      "deletedAt": null
+    },
+    {
+      "id": "6fa3c024-e345-4917-89fa-d8ba48a38a17",
+      "title": "用户头像上传失败",
+      "description": "和后端确认了，需要前端配合改一下参数。",
+      "status": "doing",
+      "assignee": "u4",
+      "due": null,
+      "attachments": [],
+      "createdBy": "u2",
+      "createdAt": "2026-11-18T18:00:00.000Z",
+      "updatedAt": "2026-11-20T01:00:00.000Z",
+      "deletedAt": null
+    },
+    {
+      "id": "624fbcdb-3819-494f-8140-2b346ea446eb",
+      "title": "Upgrade Node to 22 LTS",
+      "description": "和后端确认了，需要前端配合改一下参数。",
+      "status": "review",
+      "assignee": null,
+      "due": "2026-12-15",
+      "attachments": [],
+      "createdBy": "u4",
+      "createdAt": "2026-11-08T09:00:00.000Z",
+      "updatedAt": "2026-11-09T15:00:00.000Z",
+      "deletedAt": null
+    },
+    {
+      "id": "eb110f53-9c22-4194-8413-2e7c0c58cb2e",
+      "title": "整理周报模板",
+      "description": "需要先和设计确认交互，再动手。",
+      "status": "review",
+      "assignee": "u3",
+      "due": "2026-12-11",
+      "attachments": [],
+      "createdBy": "u4",
+      "createdAt": "2026-11-03T13:00:00.000Z",
+      "updatedAt": "2026-11-04T18:00:00.000Z",
+      "deletedAt": null
+    },
+    {
+      "id": "3f4d9115-1f99-4a94-884a-4801edce19b6",
+      "title": "接入飞书机器人通知",
+      "description": "和后端确认了，需要前端配合改一下参数。",
+      "status": "done",
+      "assignee": null,
+      "due": null,
+      "attachments": [],
+      "createdBy": "u4",
+      "createdAt": "2026-11-10T13:00:00.000Z",
+      "updatedAt": "2026-11-12T05:00:00.000Z",
+      "deletedAt": null
+    },
+    {
+      "id": "c639c8f3-da9d-4090-8d0c-b204928f12b3",
+      "title": "Fix flaky e2e test in checkout",
+      "description": "优先级不高，排在下个迭代。",
+      "status": "todo",
+      "assignee": null,
+      "due": null,
+      "attachments": [],
+      "createdBy": "u4",
+      "createdAt": "2026-11-10T09:00:00.000Z",
+      "updatedAt": "2026-11-11T17:00:00.000Z",
+      "deletedAt": null
+    },
+    {
+      "id": "de5614ef-6379-43e3-858c-383c2a4c4713",
+      "title": "订单导出 Excel 乱码",
+      "description": "需要先和设计确认交互，再动手。",
+      "status": "todo",
+      "assignee": "u2",
+      "due": "2026-12-14",
+      "attachments": [],
+      "createdBy": "u1",
+      "createdAt": "2026-11-22T18:00:00.000Z",
+      "updatedAt": "2026-11-24T17:00:00.000Z",
+      "deletedAt": null
+    },
+    {
+      "id": "8b174efa-c234-4c28-8dc9-916d870e610b",
+      "title": "设计稿评审：设置页",
+      "description": "Blocked by the infra ticket.",
+      "status": "todo",
+      "assignee": "u4",
+      "due": null,
+      "attachments": [],
+      "createdBy": "u1",
+      "createdAt": "2026-11-03T02:00:00.000Z",
+      "updatedAt": "2026-11-03T06:00:00.000Z",
+      "deletedAt": null
+    },
+    {
+      "id": "e59c9fe1-baa6-4258-86e7-9cf3957655b6",
+      "title": "移动端底部导航遮挡",
+      "description": "See the linked thread for details.",
+      "status": "todo",
+      "assignee": "u2",
+      "due": null,
+      "attachments": [],
+      "createdBy": "u4",
+      "createdAt": "2026-11-02T05:00:00.000Z",
+      "updatedAt": "2026-11-02T17:00:00.000Z",
+      "deletedAt": "2026-11-27T05:00:00.000Z"
+    },
+    {
+      "id": "41df7a5e-298a-48e5-8fb9-002c77ca6085",
+      "title": "API rate limit for /search",
+      "description": "Blocked by the infra ticket.",
+      "status": "todo",
+      "assignee": "u3",
+      "due": "2026-11-19",
+      "attachments": [],
+      "createdBy": "u4",
+      "createdAt": "2026-11-08T02:00:00.000Z",
+      "updatedAt": "2026-11-08T18:00:00.000Z",
+      "deletedAt": "2026-11-27T15:00:00.000Z"
+    },
+    {
+      "id": "b7549e8b-e6b3-4128-8469-cba78d110619",
+      "title": "数据库慢查询优化",
+      "description": "Blocked by the infra ticket.",
+      "status": "done",
+      "assignee": null,
+      "due": "2026-11-18",
+      "attachments": [],
+      "createdBy": "u1",
+      "createdAt": "2026-11-23T02:00:00.000Z",
+      "updatedAt": "2026-11-23T11:00:00.000Z",
+      "deletedAt": null
+    },
+    {
+      "id": "b8a33084-6607-4bfa-8749-a59873004102",
+      "title": "新版本发布检查清单",
+      "description": "复现步骤：\n1. 打开页面\n2. 点击按钮\n\n期望：正常显示。",
+      "status": "done",
+      "assignee": null,
+      "due": "2026-12-01",
+      "attachments": [],
+      "createdBy": "u4",
+      "createdAt": "2026-11-14T07:00:00.000Z",
+      "updatedAt": "2026-11-15T18:00:00.000Z",
+      "deletedAt": null
+    },
+    {
+      "id": "fc00c1ec-8b50-4d42-8bf4-f7a3d0660514",
+      "title": "客服反馈：退款进度看不到",
+      "description": "复现步骤：\n1. 打开页面\n2. 点击按钮\n\n期望：正常显示。",
+      "status": "review",
+      "assignee": null,
+      "due": null,
+      "attachments": [],
+      "createdBy": "u3",
+      "createdAt": "2026-11-15T15:00:00.000Z",
+      "updatedAt": "2026-11-16T16:00:00.000Z",
+      "deletedAt": null
+    },
+    {
+      "id": "8ab7a9c6-1ee9-4395-8b72-e8c8cd204835",
+      "title": "Add dark mode tokens",
+      "description": "优先级不高，排在下个迭代。",
+      "status": "review",
+      "assignee": "u2",
+      "due": "2026-11-29",
+      "attachments": [],
+      "createdBy": "u2",
+      "createdAt": "2026-11-19T18:00:00.000Z",
+      "updatedAt": "2026-11-21T04:00:00.000Z",
+      "deletedAt": null
+    },
+    {
+      "id": "78478ebb-0ada-4ccc-878e-dcf0ebc0a93c",
+      "title": "埋点方案评审",
+      "description": "优先级不高，排在下个迭代。",
+      "status": "done",
+      "assignee": null,
+      "due": "2026-12-07",
+      "attachments": [],
+      "createdBy": "u3",
+      "createdAt": "2026-11-19T13:00:00.000Z",
+      "updatedAt": "2026-11-20T06:00:00.000Z",
+      "deletedAt": null
+    },
+    {
+      "id": "9c0ce3f5-8da6-4088-86c8-ecd088a3c937",
+      "title": "C# 服务迁移到 .NET 8",
+      "description": "Blocked by the infra ticket.",
+      "status": "doing",
+      "assignee": "u4",
+      "due": "2026-11-25",
+      "attachments": [],
+      "createdBy": "u4",
+      "createdAt": "2026-11-07T08:00:00.000Z",
+      "updatedAt": "2026-11-07T20:00:00.000Z",
+      "deletedAt": null
+    },
+    {
+      "id": "56f1bdbc-82f2-486a-8286-dd2633d240de",
+      "title": "清理过期的 feature flag",
+      "description": "优先级不高，排在下个迭代。",
+      "status": "doing",
+      "assignee": "u3",
+      "due": null,
+      "attachments": [],
+      "createdBy": "u1",
+      "createdAt": "2026-11-23T12:00:00.000Z",
+      "updatedAt": "2026-11-25T06:00:00.000Z",
+      "deletedAt": null
+    },
+    {
+      "id": "a84fd090-49fb-4bbd-8a1c-3c2a09f4f3d5",
+      "title": "埋点方案评审 #20",
+      "description": "复现步骤：\n1. 打开页面\n2. 点击按钮\n\n期望：正常显示。",
+      "status": "review",
+      "assignee": null,
+      "due": "2026-11-29",
+      "attachments": [],
+      "createdBy": "u1",
+      "createdAt": "2026-11-13T18:00:00.000Z",
+      "updatedAt": "2026-11-14T05:00:00.000Z",
+      "deletedAt": null
+    },
+    {
+      "id": "90642091-8796-4e0f-8e8a-7c1e957f66be",
+      "title": "整理周报模板 #21",
+      "description": "Blocked by the infra ticket.",
+      "status": "todo",
+      "assignee": "u1",
+      "due": null,
+      "attachments": [],
+      "createdBy": "u2",
+      "createdAt": "2026-11-20T00:00:00.000Z",
+      "updatedAt": "2026-11-20T01:00:00.000Z",
+      "deletedAt": null
+    },
+    {
+      "id": "65560ee1-f8cb-41c0-8405-85990c8873a2",
+      "title": "首页加载慢，排查首屏请求 #22",
+      "description": "和后端确认了，需要前端配合改一下参数。",
+      "status": "done",
+      "assignee": "u4",
+      "due": null,
+      "attachments": [],
+      "createdBy": "u4",
+      "createdAt": "2026-11-09T18:00:00.000Z",
+      "updatedAt": "2026-11-11T02:00:00.000Z",
+      "deletedAt": null
+    },
+    {
+      "id": "de8f3422-c974-484b-8ad9-26734cf35124",
+      "title": "Upgrade Node to 22 LTS #23",
+      "description": "复现步骤：\n1. 打开页面\n2. 点击按钮\n\n期望：正常显示。",
+      "status": "todo",
+      "assignee": "u1",
+      "due": "2026-11-17",
+      "attachments": [],
+      "createdBy": "u3",
+      "createdAt": "2026-11-06T04:00:00.000Z",
+      "updatedAt": "2026-11-08T00:00:00.000Z",
+      "deletedAt": null
+    },
+    {
+      "id": "be6d0531-2634-4981-811d-f61b9422fd96",
+      "title": "Fix flaky e2e test in checkout #24",
+      "description": "优先级不高，排在下个迭代。",
+      "status": "review",
+      "assignee": "u2",
+      "due": "2026-12-12",
+      "attachments": [],
+      "createdBy": "u2",
+      "createdAt": "2026-11-19T07:00:00.000Z",
+      "updatedAt": "2026-11-20T16:00:00.000Z",
+      "deletedAt": null
+    },
+    {
+      "id": "8bd1a84a-3a8b-452d-87b4-b6c67a22e5d8",
+      "title": "设计稿评审：设置页 #25",
+      "description": "和后端确认了，需要前端配合改一下参数。",
+      "status": "todo",
+      "assignee": "u4",
+      "due": "2026-11-20",
+      "attachments": [],
+      "createdBy": "u4",
+      "createdAt": "2026-11-03T13:00:00.000Z",
+      "updatedAt": "2026-11-04T20:00:00.000Z",
+      "deletedAt": null
+    },
+    {
+      "id": "f2f18e43-823f-4dca-8c4f-894f9f3ca817",
+      "title": "设计稿评审：设置页 #26",
+      "description": "",
+      "status": "todo",
+      "assignee": null,
+      "due": null,
+      "attachments": [],
+      "createdBy": "u1",
+      "createdAt": "2026-11-21T04:00:00.000Z",
+      "updatedAt": "2026-11-22T21:00:00.000Z",
+      "deletedAt": null
+    },
+    {
+      "id": "56dad8a0-c261-4af8-8a3a-9aae97aa932b",
+      "title": "Fix flaky e2e test in checkout #27",
+      "description": "Blocked by the infra ticket.",
+      "status": "todo",
+      "assignee": "u3",
+      "due": null,
+      "attachments": [],
+      "createdBy": "u2",
+      "createdAt": "2026-11-22T01:00:00.000Z",
+      "updatedAt": "2026-11-23T00:00:00.000Z",
+      "deletedAt": null
+    },
+    {
+      "id": "729cc9a0-1f26-4741-8064-6f096f4e0747",
+      "title": "API rate limit for /search #28",
+      "description": "复现步骤：\n1. 打开页面\n2. 点击按钮\n\n期望：正常显示。",
+      "status": "todo",
+      "assignee": "u1",
+      "due": null,
+      "attachments": [],
+      "createdBy": "u3",
+      "createdAt": "2026-11-06T08:00:00.000Z",
+      "updatedAt": "2026-11-07T02:00:00.000Z",
+      "deletedAt": null
+    },
+    {
+      "id": "28571b1b-4690-4887-8d08-61f49f2616bd",
+      "title": "修复 C++ 编译警告 #29",
+      "description": "",
+      "status": "done",
+      "assignee": null,
+      "due": null,
+      "attachments": [],
+      "createdBy": "u2",
+      "createdAt": "2026-11-15T17:00:00.000Z",
+      "updatedAt": "2026-11-16T23:00:00.000Z",
+      "deletedAt": null
+    },
+    {
+      "id": "36fbde56-874d-4672-8f8a-8c1a2aa8c951",
+      "title": "Fix flaky e2e test in checkout #30",
+      "description": "需要先和设计确认交互，再动手。",
+      "status": "doing",
+      "assignee": "u1",
+      "due": null,
+      "attachments": [],
+      "createdBy": "u4",
+      "createdAt": "2026-11-26T03:00:00.000Z",
+      "updatedAt": "2026-11-26T19:00:00.000Z",
+      "deletedAt": null
+    },
+    {
+      "id": "b8032a0f-7e53-42a4-86c8-8425c90d14c8",
+      "title": "C# 服务迁移到 .NET 8 #31",
+      "description": "优先级不高，排在下个迭代。",
+      "status": "done",
+      "assignee": "u1",
+      "due": "2026-11-29",
+      "attachments": [],
+      "createdBy": "u3",
+      "createdAt": "2026-11-05T08:00:00.000Z",
+      "updatedAt": "2026-11-06T01:00:00.000Z",
+      "deletedAt": null
+    },
+    {
+      "id": "b9fb6f5c-87b5-4cf7-8c5c-e80754332744",
+      "title": "数据库慢查询优化 #32",
+      "description": "Blocked by the infra ticket.",
+      "status": "done",
+      "assignee": "u3",
+      "due": "2026-11-19",
+      "attachments": [],
+      "createdBy": "u1",
+      "createdAt": "2026-11-12T18:00:00.000Z",
+      "updatedAt": "2026-11-14T02:00:00.000Z",
+      "deletedAt": null
+    },
+    {
+      "id": "b6ab10ed-c32f-4da7-84ce-33c0d1f0c7f0",
+      "title": "数据库慢查询优化 #33",
+      "description": "复现步骤：\n1. 打开页面\n2. 点击按钮\n\n期望：正常显示。",
+      "status": "done",
+      "assignee": "u1",
+      "due": "2026-11-28",
+      "attachments": [],
+      "createdBy": "u4",
+      "createdAt": "2026-11-15T07:00:00.000Z",
+      "updatedAt": "2026-11-16T05:00:00.000Z",
+      "deletedAt": null
+    },
+    {
+      "id": "e043e157-a20e-40d5-800c-212df33b4634",
+      "title": "Add dark mode tokens #34",
+      "description": "需要先和设计确认交互，再动手。",
+      "status": "todo",
+      "assignee": "u1",
+      "due": "2026-12-16",
+      "attachments": [],
+      "createdBy": "u3",
+      "createdAt": "2026-11-08T19:00:00.000Z",
+      "updatedAt": "2026-11-09T03:00:00.000Z",
+      "deletedAt": null
+    },
+    {
+      "id": "8f38eac2-fc81-4512-8924-58ce3daeb4bb",
+      "title": "用户头像上传失败 #35",
+      "description": "需要先和设计确认交互，再动手。",
+      "status": "done",
+      "assignee": "u4",
+      "due": "2026-11-18",
+      "attachments": [],
+      "createdBy": "u1",
+      "createdAt": "2026-11-18T08:00:00.000Z",
+      "updatedAt": "2026-11-19T10:00:00.000Z",
+      "deletedAt": null
+    },
+    {
+      "id": "df52e28e-82d2-4f5e-852b-5099c2449d53",
+      "title": "客服反馈：退款进度看不到 #36",
+      "description": "复现步骤：\n1. 打开页面\n2. 点击按钮\n\n期望：正常显示。",
+      "status": "doing",
+      "assignee": "u4",
+      "due": "2026-11-28",
+      "attachments": [],
+      "createdBy": "u3",
+      "createdAt": "2026-11-15T21:00:00.000Z",
+      "updatedAt": "2026-11-16T04:00:00.000Z",
+      "deletedAt": null
+    },
+    {
+      "id": "c22f8143-5260-4e90-8324-79e57705d60b",
+      "title": "清理过期的 feature flag #37",
+      "description": "See the linked thread for details.",
+      "status": "todo",
+      "assignee": "u2",
+      "due": "2026-12-08",
+      "attachments": [],
+      "createdBy": "u1",
+      "createdAt": "2026-11-13T09:00:00.000Z",
+      "updatedAt": "2026-11-15T07:00:00.000Z",
+      "deletedAt": null
+    },
+    {
+      "id": "a6c6dbec-da46-4774-8095-4bdf61259999",
+      "title": "首页加载慢，排查首屏请求 #38",
+      "description": "Blocked by the infra ticket.",
+      "status": "done",
+      "assignee": "u1",
+      "due": "2026-12-13",
+      "attachments": [],
+      "createdBy": "u4",
+      "createdAt": "2026-11-17T20:00:00.000Z",
+      "updatedAt": "2026-11-18T04:00:00.000Z",
+      "deletedAt": null
+    },
+    {
+      "id": "597486d3-eddb-4150-8ae3-3c74e1f855d3",
+      "title": "Fix flaky e2e test in checkout #39",
+      "description": "See the linked thread for details.",
+      "status": "todo",
+      "assignee": "u2",
+      "due": "2026-12-04",
+      "attachments": [],
+      "createdBy": "u4",
+      "createdAt": "2026-11-03T03:00:00.000Z",
+      "updatedAt": "2026-11-04T23:00:00.000Z",
+      "deletedAt": null
+    },
+    {
+      "id": "fa7fd740-aad0-458a-8c78-9214e9a1851d",
+      "title": "Upgrade Node to 22 LTS #40",
+      "description": "See the linked thread for details.",
+      "status": "done",
+      "assignee": "u4",
+      "due": null,
+      "attachments": [],
+      "createdBy": "u3",
+      "createdAt": "2026-11-14T12:00:00.000Z",
+      "updatedAt": "2026-11-16T10:00:00.000Z",
+      "deletedAt": null
+    },
+    {
+      "id": "ed42c32b-a074-4b5a-8490-cb4e1017ef4d",
+      "title": "API rate limit for /search #41",
+      "description": "需要先和设计确认交互，再动手。",
+      "status": "todo",
+      "assignee": "u1",
+      "due": "2026-12-01",
+      "attachments": [],
+      "createdBy": "u4",
+      "createdAt": "2026-11-09T01:00:00.000Z",
+      "updatedAt": "2026-11-09T22:00:00.000Z",
+      "deletedAt": null
+    },
+    {
+      "id": "e2643c34-639f-4fa8-8acc-d39225c7e163",
+      "title": "新版本发布检查清单 #42",
+      "description": "需要先和设计确认交互，再动手。",
+      "status": "doing",
+      "assignee": "u3",
+      "due": null,
+      "attachments": [],
+      "createdBy": "u4",
+      "createdAt": "2026-11-15T19:00:00.000Z",
+      "updatedAt": "2026-11-17T04:00:00.000Z",
+      "deletedAt": null
+    },
+    {
+      "id": "1bf1f998-025f-4d51-8cf7-84d712b04233",
+      "title": "新版本发布检查清单 #43",
+      "description": "复现步骤：\n1. 打开页面\n2. 点击按钮\n\n期望：正常显示。",
+      "status": "todo",
+      "assignee": null,
+      "due": "2026-11-25",
+      "attachments": [],
+      "createdBy": "u2",
+      "createdAt": "2026-11-15T17:00:00.000Z",
+      "updatedAt": "2026-11-17T16:00:00.000Z",
+      "deletedAt": null
+    },
+    {
+      "id": "f9dcdaf8-bfdc-4299-8740-828a664d184c",
+      "title": "设计稿评审：设置页 #44",
+      "description": "Blocked by the infra ticket.",
+      "status": "done",
+      "assignee": null,
+      "due": null,
+      "attachments": [],
+      "createdBy": "u1",
+      "createdAt": "2026-11-02T19:00:00.000Z",
+      "updatedAt": "2026-11-03T14:00:00.000Z",
+      "deletedAt": null
+    },
+    {
+      "id": "093e3feb-aa12-40b2-80a3-a534e9fa8fd5",
+      "title": "设计稿评审：设置页 #45",
+      "description": "需要先和设计确认交互，再动手。",
+      "status": "todo",
+      "assignee": "u1",
+      "due": null,
+      "attachments": [],
+      "createdBy": "u2",
+      "createdAt": "2026-11-06T22:00:00.000Z",
+      "updatedAt": "2026-11-08T05:00:00.000Z",
+      "deletedAt": null
+    },
+    {
+      "id": "168f2e14-de7b-47e0-8db4-5a00086cad41",
+      "title": "Add dark mode tokens #46",
+      "description": "复现步骤：\n1. 打开页面\n2. 点击按钮\n\n期望：正常显示。",
+      "status": "done",
+      "assignee": "u1",
+      "due": "2026-12-11",
+      "attachments": [],
+      "createdBy": "u3",
+      "createdAt": "2026-11-13T06:00:00.000Z",
+      "updatedAt": "2026-11-13T07:00:00.000Z",
+      "deletedAt": null
+    },
+    {
+      "id": "fcb7a586-3b83-4fd1-8c21-5ac14edf3388",
+      "title": "修复 C++ 编译警告 #47",
+      "description": "优先级不高，排在下个迭代。",
+      "status": "doing",
+      "assignee": null,
+      "due": "2026-11-30",
+      "attachments": [],
+      "createdBy": "u1",
+      "createdAt": "2026-11-24T03:00:00.000Z",
+      "updatedAt": "2026-11-25T22:00:00.000Z",
+      "deletedAt": null
+    },
+    {
+      "id": "8044f4a5-9da4-45ce-897b-b8b9ea7b232a",
+      "title": "登录页在 Safari 上样式错乱 #48",
+      "description": "See the linked thread for details.",
+      "status": "review",
+      "assignee": "u3",
+      "due": "2026-11-23",
+      "attachments": [],
+      "createdBy": "u4",
+      "createdAt": "2026-11-20T23:00:00.000Z",
+      "updatedAt": "2026-11-21T05:00:00.000Z",
+      "deletedAt": null
+    },
+    {
+      "id": "6a6f0ae9-748f-4df5-82ed-293ab7d685bf",
+      "title": "修复 C++ 编译警告 #49",
+      "description": "优先级不高，排在下个迭代。",
+      "status": "todo",
+      "assignee": "u2",
+      "due": "2026-11-20",
+      "attachments": [],
+      "createdBy": "u4",
+      "createdAt": "2026-11-23T01:00:00.000Z",
+      "updatedAt": "2026-11-24T13:00:00.000Z",
+      "deletedAt": null
+    },
+    {
+      "id": "f62e015c-0931-467e-8083-5e5f323d1f55",
+      "title": "移动端底部导航遮挡 #50",
+      "description": "",
+      "status": "review",
+      "assignee": "u2",
+      "due": null,
+      "attachments": [],
+      "createdBy": "u1",
+      "createdAt": "2026-11-06T03:00:00.000Z",
+      "updatedAt": "2026-11-06T23:00:00.000Z",
+      "deletedAt": null
+    },
+    {
+      "id": "7dfe01d3-8ec6-4292-8fe4-ab3801256d55",
+      "title": "用户头像上传失败 #51",
+      "description": "See the linked thread for details.",
+      "status": "review",
+      "assignee": null,
+      "due": null,
+      "attachments": [],
+      "createdBy": "u2",
+      "createdAt": "2026-11-13T22:00:00.000Z",
+      "updatedAt": "2026-11-15T09:00:00.000Z",
+      "deletedAt": null
+    },
+    {
+      "id": "d4290f51-a284-4e25-85a0-db9a2bac991c",
+      "title": "设计稿评审：设置页 #52",
+      "description": "复现步骤：\n1. 打开页面\n2. 点击按钮\n\n期望：正常显示。",
+      "status": "doing",
+      "assignee": "u4",
+      "due": null,
+      "attachments": [],
+      "createdBy": "u3",
+      "createdAt": "2026-11-18T20:00:00.000Z",
+      "updatedAt": "2026-11-19T14:00:00.000Z",
+      "deletedAt": null
+    },
+    {
+      "id": "3636053d-0d7a-4b3b-833f-2d641326160c",
+      "title": "订单导出 Excel 乱码 #53",
+      "description": "See the linked thread for details.",
+      "status": "done",
+      "assignee": "u2",
+      "due": "2026-12-04",
+      "attachments": [],
+      "createdBy": "u3",
+      "createdAt": "2026-11-14T12:00:00.000Z",
+      "updatedAt": "2026-11-15T11:00:00.000Z",
+      "deletedAt": null
+    },
+    {
+      "id": "81f26c9a-9e23-437e-8eb8-aa1312931ba4",
+      "title": "首页加载慢，排查首屏请求 #54",
+      "description": "和后端确认了，需要前端配合改一下参数。",
+      "status": "todo",
+      "assignee": "u2",
+      "due": "2026-11-24",
+      "attachments": [],
+      "createdBy": "u4",
+      "createdAt": "2026-11-04T00:00:00.000Z",
+      "updatedAt": "2026-11-04T04:00:00.000Z",
+      "deletedAt": null
+    },
+    {
+      "id": "25a60e3c-7be4-49fe-8cf3-b32495f8bc5c",
+      "title": "登录页在 Safari 上样式错乱 #55",
+      "description": "复现步骤：\n1. 打开页面\n2. 点击按钮\n\n期望：正常显示。",
+      "status": "doing",
+      "assignee": "u4",
+      "due": "2026-12-12",
+      "attachments": [],
+      "createdBy": "u1",
+      "createdAt": "2026-11-01T10:00:00.000Z",
+      "updatedAt": "2026-11-02T16:00:00.000Z",
+      "deletedAt": null
+    },
+    {
+      "id": "dd07e002-f4ac-4636-88fb-edb413029252",
+      "title": "移动端底部导航遮挡 #56",
+      "description": "需要先和设计确认交互，再动手。",
+      "status": "done",
+      "assignee": null,
+      "due": null,
+      "attachments": [],
+      "createdBy": "u4",
+      "createdAt": "2026-11-25T03:00:00.000Z",
+      "updatedAt": "2026-11-25T04:00:00.000Z",
+      "deletedAt": null
+    },
+    {
+      "id": "bc9a91a8-9b5c-49ac-84a3-5a138acaece0",
+      "title": "登录页在 Safari 上样式错乱 #57",
+      "description": "",
+      "status": "todo",
+      "assignee": "u2",
+      "due": null,
+      "attachments": [],
+      "createdBy": "u2",
+      "createdAt": "2026-11-11T18:00:00.000Z",
+      "updatedAt": "2026-11-13T04:00:00.000Z",
+      "deletedAt": null
+    },
+    {
+      "id": "f9ef7d69-8950-482a-8350-a1b66f42b212",
+      "title": "客服反馈：退款进度看不到 #58",
+      "description": "和后端确认了，需要前端配合改一下参数。",
+      "status": "todo",
+      "assignee": "u4",
+      "due": null,
+      "attachments": [],
+      "createdBy": "u2",
+      "createdAt": "2026-11-21T07:00:00.000Z",
+      "updatedAt": "2026-11-21T17:00:00.000Z",
+      "deletedAt": null
+    },
+    {
+      "id": "77471f2d-dea9-4cad-8e03-6ba0b89e2ee1",
+      "title": "Add dark mode tokens #59",
+      "description": "需要先和设计确认交互，再动手。",
+      "status": "todo",
+      "assignee": null,
+      "due": "2026-11-22",
+      "attachments": [],
+      "createdBy": "u4",
+      "createdAt": "2026-11-06T19:00:00.000Z",
+      "updatedAt": "2026-11-07T22:00:00.000Z",
+      "deletedAt": null
+    }
+  ],
+  "comments": [
+    {
+      "id": "376c0443-f87d-4530-830e-462e05b07a8f",
+      "taskId": "f62e015c-0931-467e-8083-5e5f323d1f55",
+      "author": "u2",
+      "body": "这个周五前能好吗？",
+      "createdAt": "2026-11-28T10:00:00.000Z"
+    },
+    {
+      "id": "312485aa-546d-4b37-8123-3f173c78f5fd",
+      "taskId": "6fa3c024-e345-4917-89fa-d8ba48a38a17",
+      "author": "u3",
+      "body": "我来看一下",
+      "createdAt": "2026-11-04T14:00:00.000Z"
+    },
+    {
+      "id": "b83a5eb0-33b1-47d6-8f7b-2b8b49532e8b",
+      "taskId": "b9fb6f5c-87b5-4cf7-8c5c-e80754332744",
+      "author": "u4",
+      "body": "已合并",
+      "createdAt": "2026-11-26T18:00:00.000Z"
+    },
+    {
+      "id": "2a626493-e0a5-4bed-8dbc-2d2c922e837f",
+      "taskId": "8044f4a5-9da4-45ce-897b-b8b9ea7b232a",
+      "author": "u1",
+      "body": "Need more info",
+      "createdAt": "2026-11-03T08:00:00.000Z"
+    },
+    {
+      "id": "b0b5707b-4d9d-4160-8f2a-a7136ab6fb82",
+      "taskId": "25a60e3c-7be4-49fe-8cf3-b32495f8bc5c",
+      "author": "u1",
+      "body": "等设计稿",
+      "createdAt": "2026-11-15T17:00:00.000Z"
+    },
+    {
+      "id": "eff55f8b-4366-4065-82ea-0bdf8431ac00",
+      "taskId": "fa49ffd7-8c55-4a04-8b43-1dbacf32a93e",
+      "author": "u3",
+      "body": "已经复现了",
+      "createdAt": "2026-11-15T13:00:00.000Z"
+    },
+    {
+      "id": "485577af-46b3-4ad1-8895-12385304507d",
+      "taskId": "36fbde56-874d-4672-8f8a-8c1a2aa8c951",
+      "author": "u4",
+      "body": "Need more info",
+      "createdAt": "2026-11-12T18:00:00.000Z"
+    },
+    {
+      "id": "02b717d1-8196-4fc3-86d9-44bb7b6bdd30",
+      "taskId": "9c0ce3f5-8da6-4088-86c8-ecd088a3c937",
+      "author": "u1",
+      "body": "PR 已提，麻烦 review",
+      "createdAt": "2026-11-12T16:00:00.000Z"
+    },
+    {
+      "id": "e45f2e4d-c90b-4cc3-84e3-d2790219a51d",
+      "taskId": "3f4d9115-1f99-4a94-884a-4801edce19b6",
+      "author": "u3",
+      "body": "已合并",
+      "createdAt": "2026-11-16T13:00:00.000Z"
+    },
+    {
+      "id": "70937771-93d7-4d63-824a-717b58d838e3",
+      "taskId": "624fbcdb-3819-494f-8140-2b346ea446eb",
+      "author": "u2",
+      "body": "等设计稿",
+      "createdAt": "2026-11-12T18:00:00.000Z"
+    },
+    {
+      "id": "a0eba1c0-3783-4fe1-851b-bef4851805e4",
+      "taskId": "f62e015c-0931-467e-8083-5e5f323d1f55",
+      "author": "u4",
+      "body": "PR 已提，麻烦 review",
+      "createdAt": "2026-11-18T05:00:00.000Z"
+    },
+    {
+      "id": "462a2fb5-dd81-4189-816c-7643d15f940d",
+      "taskId": "8b174efa-c234-4c28-8dc9-916d870e610b",
+      "author": "u3",
+      "body": "Need more info",
+      "createdAt": "2026-11-03T14:00:00.000Z"
+    },
+    {
+      "id": "25678ea4-c7da-4f38-8a8f-9065e49cd6cf",
+      "taskId": "f9dcdaf8-bfdc-4299-8740-828a664d184c",
+      "author": "u3",
+      "body": "已合并",
+      "createdAt": "2026-11-10T06:00:00.000Z"
+    },
+    {
+      "id": "12a0786a-e843-4c6d-89b6-2ddaa4913991",
+      "taskId": "fa873dc0-0c9f-42c5-88a8-d992044b98fc",
+      "author": "u1",
+      "body": "已合并",
+      "createdAt": "2026-11-14T15:00:00.000Z"
+    },
+    {
+      "id": "9f0d7838-d8f6-4ff5-8cc9-13bdf7918839",
+      "taskId": "be6d0531-2634-4981-811d-f61b9422fd96",
+      "author": "u1",
+      "body": "Need more info",
+      "createdAt": "2026-11-03T04:00:00.000Z"
+    },
+    {
+      "id": "9e84207d-af3a-4e2b-8c2c-9e6a66c3b50b",
+      "taskId": "78478ebb-0ada-4ccc-878e-dcf0ebc0a93c",
+      "author": "u3",
+      "body": "这个周五前能好吗？",
+      "createdAt": "2026-11-10T08:00:00.000Z"
+    },
+    {
+      "id": "ad804b21-d51c-41e1-8569-e20d2e9d64bd",
+      "taskId": "8044f4a5-9da4-45ce-897b-b8b9ea7b232a",
+      "author": "u2",
+      "body": "我来看一下",
+      "createdAt": "2026-11-01T10:00:00.000Z"
+    },
+    {
+      "id": "8d0c54c0-6fe0-4c61-8dfb-b077634312c0",
+      "taskId": "bc9a91a8-9b5c-49ac-84a3-5a138acaece0",
+      "author": "u4",
+      "body": "已合并",
+      "createdAt": "2026-11-11T01:00:00.000Z"
+    },
+    {
+      "id": "6a56e129-b7a8-4a9d-80d8-aec48c07e795",
+      "taskId": "b8a33084-6607-4bfa-8749-a59873004102",
+      "author": "u2",
+      "body": "这个周五前能好吗？",
+      "createdAt": "2026-11-20T12:00:00.000Z"
+    },
+    {
+      "id": "b7e52ac8-f2f1-4517-839e-a041f2cd5342",
+      "taskId": "3f4d9115-1f99-4a94-884a-4801edce19b6",
+      "author": "u3",
+      "body": "这个周五前能好吗？",
+      "createdAt": "2026-11-17T05:00:00.000Z"
+    },
+    {
+      "id": "e1d50617-fda9-47fe-8e4d-f04d2351f9c4",
+      "taskId": "fa7fd740-aad0-458a-8c78-9214e9a1851d",
+      "author": "u1",
+      "body": "已经复现了",
+      "createdAt": "2026-11-15T03:00:00.000Z"
+    },
+    {
+      "id": "460ffb68-148b-4648-8345-037e571f7b18",
+      "taskId": "36fbde56-874d-4672-8f8a-8c1a2aa8c951",
+      "author": "u3",
+      "body": "等设计稿",
+      "createdAt": "2026-11-17T18:00:00.000Z"
+    },
+    {
+      "id": "0b96acf4-45fd-4163-8d22-d768eb085c88",
+      "taskId": "fa873dc0-0c9f-42c5-88a8-d992044b98fc",
+      "author": "u4",
+      "body": "已合并",
+      "createdAt": "2026-11-16T18:00:00.000Z"
+    },
+    {
+      "id": "79f0c8bd-496f-461e-8e38-eeced0b696e0",
+      "taskId": "b6ab10ed-c32f-4da7-84ce-33c0d1f0c7f0",
+      "author": "u1",
+      "body": "已合并",
+      "createdAt": "2026-11-15T20:00:00.000Z"
+    },
+    {
+      "id": "e0f4a62e-b0cf-4da8-8db0-881808b4c238",
+      "taskId": "56f1bdbc-82f2-486a-8286-dd2633d240de",
+      "author": "u1",
+      "body": "等设计稿",
+      "createdAt": "2026-11-12T05:00:00.000Z"
+    },
+    {
+      "id": "9fbc9619-f5ba-42c7-8d06-561bbdaa0463",
+      "taskId": "8ab7a9c6-1ee9-4395-8b72-e8c8cd204835",
+      "author": "u1",
+      "body": "等设计稿",
+      "createdAt": "2026-11-19T13:00:00.000Z"
+    },
+    {
+      "id": "f039999d-4f41-4b15-89b6-3b8646f93917",
+      "taskId": "56dad8a0-c261-4af8-8a3a-9aae97aa932b",
+      "author": "u2",
+      "body": "LGTM",
+      "createdAt": "2026-11-15T08:00:00.000Z"
+    },
+    {
+      "id": "bcd08f3f-18b5-48a4-88bd-7c925ac30765",
+      "taskId": "41df7a5e-298a-48e5-8fb9-002c77ca6085",
+      "author": "u1",
+      "body": "LGTM",
+      "createdAt": "2026-11-28T09:00:00.000Z"
+    },
+    {
+      "id": "8220be4d-90f1-4a0f-8eb6-e1d40d1213cc",
+      "taskId": "d4290f51-a284-4e25-85a0-db9a2bac991c",
+      "author": "u2",
+      "body": "Need more info",
+      "createdAt": "2026-11-06T13:00:00.000Z"
+    },
+    {
+      "id": "cbc647e0-9494-45d7-8e4b-a56c16083440",
+      "taskId": "f2f18e43-823f-4dca-8c4f-894f9f3ca817",
+      "author": "u2",
+      "body": "已合并",
+      "createdAt": "2026-11-19T12:00:00.000Z"
+    },
+    {
+      "id": "a630855c-9bd9-4c9b-827a-2e7aec604021",
+      "taskId": "fc00c1ec-8b50-4d42-8bf4-f7a3d0660514",
+      "author": "u4",
+      "body": "LGTM",
+      "createdAt": "2026-11-27T12:00:00.000Z"
+    },
+    {
+      "id": "3077cd50-c5bd-4a22-89f0-5dee6aabf5d8",
+      "taskId": "de5614ef-6379-43e3-858c-383c2a4c4713",
+      "author": "u2",
+      "body": "Need more info",
+      "createdAt": "2026-11-02T12:00:00.000Z"
+    },
+    {
+      "id": "16834c08-e0f8-411a-8347-dd0e03a577ba",
+      "taskId": "a84fd090-49fb-4bbd-8a1c-3c2a09f4f3d5",
+      "author": "u4",
+      "body": "LGTM",
+      "createdAt": "2026-11-25T18:00:00.000Z"
+    },
+    {
+      "id": "39b91bd3-293e-4e96-8a19-2a3832baef90",
+      "taskId": "56f1bdbc-82f2-486a-8286-dd2633d240de",
+      "author": "u1",
+      "body": "我来看一下",
+      "createdAt": "2026-11-26T08:00:00.000Z"
+    },
+    {
+      "id": "e9093f7c-36a9-4a51-87ed-fa5cad865cca",
+      "taskId": "de5614ef-6379-43e3-858c-383c2a4c4713",
+      "author": "u1",
+      "body": "已经复现了",
+      "createdAt": "2026-11-17T23:00:00.000Z"
+    },
+    {
+      "id": "c5b0aedf-c04b-4ef9-83a2-e0b011bc5318",
+      "taskId": "f62e015c-0931-467e-8083-5e5f323d1f55",
+      "author": "u2",
+      "body": "已经复现了",
+      "createdAt": "2026-11-05T21:00:00.000Z"
+    },
+    {
+      "id": "06549e48-f049-4442-8f1f-68d2a4d75b6a",
+      "taskId": "e59c9fe1-baa6-4258-86e7-9cf3957655b6",
+      "author": "u4",
+      "body": "Need more info",
+      "createdAt": "2026-11-05T17:00:00.000Z"
+    },
+    {
+      "id": "0936203b-2d4b-4f5f-8cd7-46f82d22bb85",
+      "taskId": "fa49ffd7-8c55-4a04-8b43-1dbacf32a93e",
+      "author": "u2",
+      "body": "已合并",
+      "createdAt": "2026-11-11T23:00:00.000Z"
+    },
+    {
+      "id": "1e3daf0a-a448-46e0-8748-f944dfc1510e",
+      "taskId": "168f2e14-de7b-47e0-8db4-5a00086cad41",
+      "author": "u3",
+      "body": "Need more info",
+      "createdAt": "2026-11-08T07:00:00.000Z"
+    },
+    {
+      "id": "15bf4cc5-6194-4525-8bec-3c917e54b677",
+      "taskId": "597486d3-eddb-4150-8ae3-3c74e1f855d3",
+      "author": "u3",
+      "body": "等设计稿",
+      "createdAt": "2026-11-10T22:00:00.000Z"
+    },
+    {
+      "id": "7f1a2ec0-3921-4ff3-8cf7-11c7ba7596a4",
+      "taskId": "f9ef7d69-8950-482a-8350-a1b66f42b212",
+      "author": "u1",
+      "body": "已经复现了",
+      "createdAt": "2026-11-27T03:00:00.000Z"
+    },
+    {
+      "id": "d8155881-e607-4708-8890-d4f580ff05d4",
+      "taskId": "f2f18e43-823f-4dca-8c4f-894f9f3ca817",
+      "author": "u3",
+      "body": "LGTM",
+      "createdAt": "2026-11-07T22:00:00.000Z"
+    },
+    {
+      "id": "2b55f648-31b0-44cd-811b-2231856bf9f3",
+      "taskId": "b7549e8b-e6b3-4128-8469-cba78d110619",
+      "author": "u1",
+      "body": "等设计稿",
+      "createdAt": "2026-11-20T05:00:00.000Z"
+    },
+    {
+      "id": "f8340870-4f2f-4ba8-8182-c18120a01a15",
+      "taskId": "fa873dc0-0c9f-42c5-88a8-d992044b98fc",
+      "author": "u4",
+      "body": "已经复现了",
+      "createdAt": "2026-11-04T01:00:00.000Z"
+    },
+    {
+      "id": "6c8705d5-f0c5-45ab-82a7-e7ee45911df9",
+      "taskId": "bc9a91a8-9b5c-49ac-84a3-5a138acaece0",
+      "author": "u3",
+      "body": "LGTM",
+      "createdAt": "2026-11-07T22:00:00.000Z"
+    },
+    {
+      "id": "cc355f72-5e77-4797-89c4-9f6e30a9b9b0",
+      "taskId": "093e3feb-aa12-40b2-80a3-a534e9fa8fd5",
+      "author": "u2",
+      "body": "已经复现了",
+      "createdAt": "2026-11-17T17:00:00.000Z"
+    },
+    {
+      "id": "b9f1360d-e438-48c7-88df-70558b148ea4",
+      "taskId": "8f38eac2-fc81-4512-8924-58ce3daeb4bb",
+      "author": "u1",
+      "body": "我来看一下",
+      "createdAt": "2026-11-12T22:00:00.000Z"
+    },
+    {
+      "id": "507513c6-5c19-42d0-8393-eb4d47a472ed",
+      "taskId": "8b174efa-c234-4c28-8dc9-916d870e610b",
+      "author": "u3",
+      "body": "Need more info",
+      "createdAt": "2026-11-15T07:00:00.000Z"
+    },
+    {
+      "id": "8572fe16-2dfe-4d69-8745-f377fe5bd5ec",
+      "taskId": "3636053d-0d7a-4b3b-833f-2d641326160c",
+      "author": "u2",
+      "body": "已合并",
+      "createdAt": "2026-11-24T04:00:00.000Z"
+    },
+    {
+      "id": "7c76b1e2-8ef9-4311-831d-44fcfbae8458",
+      "taskId": "78478ebb-0ada-4ccc-878e-dcf0ebc0a93c",
+      "author": "u1",
+      "body": "等设计稿",
+      "createdAt": "2026-11-20T16:00:00.000Z"
+    },
+    {
+      "id": "86a38fce-6a61-404e-837c-c78ea3c882af",
+      "taskId": "ed42c32b-a074-4b5a-8490-cb4e1017ef4d",
+      "author": "u1",
+      "body": "等设计稿",
+      "createdAt": "2026-11-05T22:00:00.000Z"
+    },
+    {
+      "id": "ae698b36-cb75-4afd-8365-0bac794ffedf",
+      "taskId": "25a60e3c-7be4-49fe-8cf3-b32495f8bc5c",
+      "author": "u4",
+      "body": "等设计稿",
+      "createdAt": "2026-11-14T02:00:00.000Z"
+    },
+    {
+      "id": "531ec637-25c7-4b8e-8a61-345c3855f2de",
+      "taskId": "7dfe01d3-8ec6-4292-8fe4-ab3801256d55",
+      "author": "u2",
+      "body": "等设计稿",
+      "createdAt": "2026-11-21T02:00:00.000Z"
+    },
+    {
+      "id": "442e1f42-bf90-4aeb-8acf-018c2f179b80",
+      "taskId": "1bf1f998-025f-4d51-8cf7-84d712b04233",
+      "author": "u4",
+      "body": "Need more info",
+      "createdAt": "2026-11-13T13:00:00.000Z"
+    },
+    {
+      "id": "70407473-0097-4dd9-81d9-44302aac27e4",
+      "taskId": "25a60e3c-7be4-49fe-8cf3-b32495f8bc5c",
+      "author": "u4",
+      "body": "PR 已提，麻烦 review",
+      "createdAt": "2026-11-20T09:00:00.000Z"
+    },
+    {
+      "id": "0e3e41cc-ea0d-4e1f-8029-fcf920311313",
+      "taskId": "b9fb6f5c-87b5-4cf7-8c5c-e80754332744",
+      "author": "u4",
+      "body": "这个周五前能好吗？",
+      "createdAt": "2026-11-04T20:00:00.000Z"
+    },
+    {
+      "id": "e3113bf1-8d40-4426-8b42-de0d7034e930",
+      "taskId": "6a6f0ae9-748f-4df5-82ed-293ab7d685bf",
+      "author": "u2",
+      "body": "我来看一下",
+      "createdAt": "2026-11-26T18:00:00.000Z"
+    },
+    {
+      "id": "b2fa3bff-ce0f-42f8-8f35-573c2935534d",
+      "taskId": "e59c9fe1-baa6-4258-86e7-9cf3957655b6",
+      "author": "u4",
+      "body": "PR 已提，麻烦 review",
+      "createdAt": "2026-11-12T08:00:00.000Z"
+    },
+    {
+      "id": "cb81d608-49cb-4234-890e-89d10cb138cb",
+      "taskId": "de5614ef-6379-43e3-858c-383c2a4c4713",
+      "author": "u2",
+      "body": "我来看一下",
+      "createdAt": "2026-11-26T15:00:00.000Z"
+    },
+    {
+      "id": "538b4a2e-0392-48b6-81a4-df73e01591d1",
+      "taskId": "fc00c1ec-8b50-4d42-8bf4-f7a3d0660514",
+      "author": "u1",
+      "body": "PR 已提，麻烦 review",
+      "createdAt": "2026-11-27T12:00:00.000Z"
+    },
+    {
+      "id": "e445b3a6-ea74-4f9e-8df2-1857c2fcdd31",
+      "taskId": "8b174efa-c234-4c28-8dc9-916d870e610b",
+      "author": "u4",
+      "body": "Need more info",
+      "createdAt": "2026-11-19T22:00:00.000Z"
+    },
+    {
+      "id": "16bdf67a-aeae-4ac0-8e0c-b728fa094bd2",
+      "taskId": "de8f3422-c974-484b-8ad9-26734cf35124",
+      "author": "u2",
+      "body": "LGTM",
+      "createdAt": "2026-11-13T23:00:00.000Z"
+    },
+    {
+      "id": "fd9c4506-1cb5-4fa2-81b7-a5c962f5d9e7",
+      "taskId": "fa873dc0-0c9f-42c5-88a8-d992044b98fc",
+      "author": "u4",
+      "body": "Need more info",
+      "createdAt": "2026-11-15T00:00:00.000Z"
+    },
+    {
+      "id": "578e8078-41f2-4f84-83b2-7b5a30e70aff",
+      "taskId": "8b174efa-c234-4c28-8dc9-916d870e610b",
+      "author": "u1",
+      "body": "LGTM",
+      "createdAt": "2026-11-03T03:00:00.000Z"
+    },
+    {
+      "id": "ea45f122-8c28-458c-85dd-5f2363be1432",
+      "taskId": "de5614ef-6379-43e3-858c-383c2a4c4713",
+      "author": "u1",
+      "body": "我来看一下",
+      "createdAt": "2026-11-10T08:00:00.000Z"
+    },
+    {
+      "id": "3a5d2e59-0093-4f51-8754-4b87e5cd13a8",
+      "taskId": "8bd1a84a-3a8b-452d-87b4-b6c67a22e5d8",
+      "author": "u2",
+      "body": "等设计稿",
+      "createdAt": "2026-11-18T19:00:00.000Z"
+    },
+    {
+      "id": "864e769d-fc66-435f-84e4-67cf6e0e30e8",
+      "taskId": "b6ab10ed-c32f-4da7-84ce-33c0d1f0c7f0",
+      "author": "u2",
+      "body": "Need more info",
+      "createdAt": "2026-11-02T20:00:00.000Z"
+    },
+    {
+      "id": "0b1bc4ba-da54-4fd4-8327-d301c1dafbae",
+      "taskId": "3636053d-0d7a-4b3b-833f-2d641326160c",
+      "author": "u4",
+      "body": "LGTM",
+      "createdAt": "2026-11-21T15:00:00.000Z"
+    },
+    {
+      "id": "a658b763-8578-4d4a-8ede-627239dc19d1",
+      "taskId": "8f38eac2-fc81-4512-8924-58ce3daeb4bb",
+      "author": "u1",
+      "body": "等设计稿",
+      "createdAt": "2026-11-07T18:00:00.000Z"
+    },
+    {
+      "id": "9bc1caa9-5b73-4dfb-85c2-b1b9a09d2fbf",
+      "taskId": "8044f4a5-9da4-45ce-897b-b8b9ea7b232a",
+      "author": "u2",
+      "body": "Need more info",
+      "createdAt": "2026-11-21T01:00:00.000Z"
+    },
+    {
+      "id": "a0134290-68b5-47e4-8b2d-db87c92765ff",
+      "taskId": "3f4d9115-1f99-4a94-884a-4801edce19b6",
+      "author": "u3",
+      "body": "我来看一下",
+      "createdAt": "2026-11-16T03:00:00.000Z"
+    },
+    {
+      "id": "2b1c452d-b1f8-45c8-8e32-541412857582",
+      "taskId": "fa873dc0-0c9f-42c5-88a8-d992044b98fc",
+      "author": "u4",
+      "body": "这个周五前能好吗？",
+      "createdAt": "2026-11-19T20:00:00.000Z"
+    },
+    {
+      "id": "eac53e77-b376-4054-849a-b09165f74901",
+      "taskId": "90642091-8796-4e0f-8e8a-7c1e957f66be",
+      "author": "u1",
+      "body": "我来看一下",
+      "createdAt": "2026-11-12T09:00:00.000Z"
+    },
+    {
+      "id": "5b155146-0127-4e56-8726-1a93791e3ad4",
+      "taskId": "624fbcdb-3819-494f-8140-2b346ea446eb",
+      "author": "u4",
+      "body": "等设计稿",
+      "createdAt": "2026-11-02T09:00:00.000Z"
+    },
+    {
+      "id": "f1b53413-735b-4afd-8dc3-a7164a1a8572",
+      "taskId": "b7549e8b-e6b3-4128-8469-cba78d110619",
+      "author": "u2",
+      "body": "我来看一下",
+      "createdAt": "2026-11-08T23:00:00.000Z"
+    },
+    {
+      "id": "062dada0-76d0-45ea-8fba-9924303e8bc5",
+      "taskId": "28571b1b-4690-4887-8d08-61f49f2616bd",
+      "author": "u1",
+      "body": "LGTM",
+      "createdAt": "2026-11-01T13:00:00.000Z"
+    },
+    {
+      "id": "6e602e3e-6366-4ed7-8ca8-901e9f2a927a",
+      "taskId": "b8a33084-6607-4bfa-8749-a59873004102",
+      "author": "u3",
+      "body": "PR 已提，麻烦 review",
+      "createdAt": "2026-11-06T15:00:00.000Z"
+    },
+    {
+      "id": "effd1d01-4956-4bad-8ce2-fdab20b1aa07",
+      "taskId": "00b50545-548c-4a63-89c8-2300b8cca675",
+      "author": "u3",
+      "body": "等设计稿",
+      "createdAt": "2026-11-26T15:00:00.000Z"
+    },
+    {
+      "id": "1980d538-cafb-47cb-835b-207d14408384",
+      "taskId": "81f26c9a-9e23-437e-8eb8-aa1312931ba4",
+      "author": "u1",
+      "body": "我来看一下",
+      "createdAt": "2026-11-11T17:00:00.000Z"
+    },
+    {
+      "id": "b248038e-668c-4e79-8f0f-1d3b52597223",
+      "taskId": "ed42c32b-a074-4b5a-8490-cb4e1017ef4d",
+      "author": "u2",
+      "body": "PR 已提，麻烦 review",
+      "createdAt": "2026-11-19T05:00:00.000Z"
+    },
+    {
+      "id": "3b722636-f0a1-4554-8914-d9eb3448d5c5",
+      "taskId": "c639c8f3-da9d-4090-8d0c-b204928f12b3",
+      "author": "u1",
+      "body": "我来看一下",
+      "createdAt": "2026-11-06T13:00:00.000Z"
+    },
+    {
+      "id": "6c265d00-cacd-4813-8f74-a24ada5df648",
+      "taskId": "b9fb6f5c-87b5-4cf7-8c5c-e80754332744",
+      "author": "u1",
+      "body": "我来看一下",
+      "createdAt": "2026-11-12T06:00:00.000Z"
+    },
+    {
+      "id": "265bda22-a45b-444c-8d24-b86326d339ac",
+      "taskId": "729cc9a0-1f26-4741-8064-6f096f4e0747",
+      "author": "u4",
+      "body": "等设计稿",
+      "createdAt": "2026-11-02T08:00:00.000Z"
+    },
+    {
+      "id": "a643544b-5e14-4469-8376-274df6ae9b5d",
+      "taskId": "fa49ffd7-8c55-4a04-8b43-1dbacf32a93e",
+      "author": "u3",
+      "body": "Need more info",
+      "createdAt": "2026-11-18T05:00:00.000Z"
+    },
+    {
+      "id": "b808ae6c-0cff-42ac-8728-8747d1ee290f",
+      "taskId": "7dfe01d3-8ec6-4292-8fe4-ab3801256d55",
+      "author": "u3",
+      "body": "我来看一下",
+      "createdAt": "2026-11-12T13:00:00.000Z"
+    },
+    {
+      "id": "1d83ff3c-dcba-4676-8466-374590a607c1",
+      "taskId": "e043e157-a20e-40d5-800c-212df33b4634",
+      "author": "u3",
+      "body": "已经复现了",
+      "createdAt": "2026-11-06T22:00:00.000Z"
+    },
+    {
+      "id": "40c54ef6-0970-4ce0-876e-a7078cd0887c",
+      "taskId": "ed42c32b-a074-4b5a-8490-cb4e1017ef4d",
+      "author": "u2",
+      "body": "这个周五前能好吗？",
+      "createdAt": "2026-11-10T23:00:00.000Z"
+    },
+    {
+      "id": "d38178ae-b282-4028-8c55-ff0f752e941d",
+      "taskId": "3636053d-0d7a-4b3b-833f-2d641326160c",
+      "author": "u4",
+      "body": "Need more info",
+      "createdAt": "2026-11-12T06:00:00.000Z"
+    },
+    {
+      "id": "8d3e640f-7bfe-4c34-8c4d-7c9d48031ac7",
+      "taskId": "f2f18e43-823f-4dca-8c4f-894f9f3ca817",
+      "author": "u4",
+      "body": "等设计稿",
+      "createdAt": "2026-11-14T14:00:00.000Z"
+    },
+    {
+      "id": "31463381-61ff-4578-8dde-8228488657c8",
+      "taskId": "f9ef7d69-8950-482a-8350-a1b66f42b212",
+      "author": "u1",
+      "body": "等设计稿",
+      "createdAt": "2026-11-07T06:00:00.000Z"
+    },
+    {
+      "id": "3e5130a0-017f-4685-8e65-2c9f64b81b53",
+      "taskId": "b9fb6f5c-87b5-4cf7-8c5c-e80754332744",
+      "author": "u4",
+      "body": "已经复现了",
+      "createdAt": "2026-11-17T04:00:00.000Z"
+    },
+    {
+      "id": "c91a2579-22dc-4f92-8a22-736e39936512",
+      "taskId": "fc00c1ec-8b50-4d42-8bf4-f7a3d0660514",
+      "author": "u1",
+      "body": "我来看一下",
+      "createdAt": "2026-11-09T10:00:00.000Z"
+    },
+    {
+      "id": "ec995bfb-da30-470d-88e8-83aec5936c42",
+      "taskId": "ed42c32b-a074-4b5a-8490-cb4e1017ef4d",
+      "author": "u2",
+      "body": "LGTM",
+      "createdAt": "2026-11-12T15:00:00.000Z"
+    },
+    {
+      "id": "0d064c1c-c3cb-494f-8e98-c36905cf444d",
+      "taskId": "b8032a0f-7e53-42a4-86c8-8425c90d14c8",
+      "author": "u3",
+      "body": "已合并",
+      "createdAt": "2026-11-24T06:00:00.000Z"
+    },
+    {
+      "id": "34dac1e7-6562-4939-8ea3-33df3c6d3652",
+      "taskId": "f9ef7d69-8950-482a-8350-a1b66f42b212",
+      "author": "u4",
+      "body": "已合并",
+      "createdAt": "2026-11-06T10:00:00.000Z"
+    },
+    {
+      "id": "1aa7ca56-f55c-4650-8cb9-a37196c72c0c",
+      "taskId": "7dfe01d3-8ec6-4292-8fe4-ab3801256d55",
+      "author": "u4",
+      "body": "PR 已提，麻烦 review",
+      "createdAt": "2026-11-21T05:00:00.000Z"
+    },
+    {
+      "id": "d0375aab-55f3-40fa-88c6-c6b6292e6158",
+      "taskId": "25a60e3c-7be4-49fe-8cf3-b32495f8bc5c",
+      "author": "u3",
+      "body": "这个周五前能好吗？",
+      "createdAt": "2026-11-25T17:00:00.000Z"
+    },
+    {
+      "id": "7a7e6860-96a7-4c82-827c-34ba73d67848",
+      "taskId": "1bf1f998-025f-4d51-8cf7-84d712b04233",
+      "author": "u2",
+      "body": "Need more info",
+      "createdAt": "2026-11-19T07:00:00.000Z"
+    },
+    {
+      "id": "03cba893-f930-4eb8-874a-5587687bdffe",
+      "taskId": "fcb7a586-3b83-4fd1-8c21-5ac14edf3388",
+      "author": "u3",
+      "body": "PR 已提，麻烦 review",
+      "createdAt": "2026-11-27T11:00:00.000Z"
+    },
+    {
+      "id": "a0f81593-b1d9-4b4f-8fa6-69cd9c9f824b",
+      "taskId": "a6c6dbec-da46-4774-8095-4bdf61259999",
+      "author": "u3",
+      "body": "已合并",
+      "createdAt": "2026-11-05T08:00:00.000Z"
+    },
+    {
+      "id": "731bdf80-efdb-4500-80e2-97cf385f722a",
+      "taskId": "df52e28e-82d2-4f5e-852b-5099c2449d53",
+      "author": "u4",
+      "body": "已合并",
+      "createdAt": "2026-11-16T10:00:00.000Z"
+    },
+    {
+      "id": "46caa069-3e34-492b-838e-931aa344b07f",
+      "taskId": "8f38eac2-fc81-4512-8924-58ce3daeb4bb",
+      "author": "u4",
+      "body": "已经复现了",
+      "createdAt": "2026-11-21T12:00:00.000Z"
+    },
+    {
+      "id": "546d7ba8-f0db-4806-80dc-51b68ccab60b",
+      "taskId": "597486d3-eddb-4150-8ae3-3c74e1f855d3",
+      "author": "u1",
+      "body": "已经复现了",
+      "createdAt": "2026-11-19T13:00:00.000Z"
+    },
+    {
+      "id": "c972fdf5-f772-4ab6-8df3-fb8b5743d8a9",
+      "taskId": "729cc9a0-1f26-4741-8064-6f096f4e0747",
+      "author": "u1",
+      "body": "Need more info",
+      "createdAt": "2026-11-04T05:00:00.000Z"
+    },
+    {
+      "id": "c475c4d4-cf42-42ec-8c34-1570197fc4f0",
+      "taskId": "8044f4a5-9da4-45ce-897b-b8b9ea7b232a",
+      "author": "u2",
+      "body": "这个周五前能好吗？",
+      "createdAt": "2026-11-28T01:00:00.000Z"
+    },
+    {
+      "id": "d15dd5fe-f58a-4d73-83bd-e46a0a49d3d3",
+      "taskId": "28571b1b-4690-4887-8d08-61f49f2616bd",
+      "author": "u1",
+      "body": "等设计稿",
+      "createdAt": "2026-11-10T01:00:00.000Z"
+    },
+    {
+      "id": "54c8bf4c-9919-4474-8b2c-adf40df9c7b3",
+      "taskId": "b7549e8b-e6b3-4128-8469-cba78d110619",
+      "author": "u3",
+      "body": "已合并",
+      "createdAt": "2026-11-15T10:00:00.000Z"
+    },
+    {
+      "id": "0ed9643d-cf5f-4c60-8438-60aeacb7de3e",
+      "taskId": "25a60e3c-7be4-49fe-8cf3-b32495f8bc5c",
+      "author": "u2",
+      "body": "LGTM",
+      "createdAt": "2026-11-06T03:00:00.000Z"
+    },
+    {
+      "id": "5accb3e3-338e-4947-8731-410fdc55aa66",
+      "taskId": "e2643c34-639f-4fa8-8acc-d39225c7e163",
+      "author": "u2",
+      "body": "等设计稿",
+      "createdAt": "2026-11-14T03:00:00.000Z"
+    },
+    {
+      "id": "8d38fbfe-04ed-4eb0-8683-11280fc970bb",
+      "taskId": "00b50545-548c-4a63-89c8-2300b8cca675",
+      "author": "u1",
+      "body": "等设计稿",
+      "createdAt": "2026-11-17T11:00:00.000Z"
+    },
+    {
+      "id": "738f7653-5f90-40fb-8966-3751c095230c",
+      "taskId": "8b174efa-c234-4c28-8dc9-916d870e610b",
+      "author": "u1",
+      "body": "等设计稿",
+      "createdAt": "2026-11-21T21:00:00.000Z"
+    },
+    {
+      "id": "71ecf346-d409-43d3-80cb-9d7e067b05d3",
+      "taskId": "b6ab10ed-c32f-4da7-84ce-33c0d1f0c7f0",
+      "author": "u1",
+      "body": "已合并",
+      "createdAt": "2026-11-27T14:00:00.000Z"
+    },
+    {
+      "id": "4c9937a0-867e-4dfe-8f91-1982723190ef",
+      "taskId": "624fbcdb-3819-494f-8140-2b346ea446eb",
+      "author": "u3",
+      "body": "我来看一下",
+      "createdAt": "2026-11-19T08:00:00.000Z"
+    },
+    {
+      "id": "6a08bcca-e9c1-49bd-87e6-27d6e06822f0",
+      "taskId": "9928b4b1-0206-4b42-839d-0879b05cd7c7",
+      "author": "u4",
+      "body": "LGTM",
+      "createdAt": "2026-11-16T15:00:00.000Z"
+    },
+    {
+      "id": "520074f3-b7a6-4522-835c-55d9cdb0da71",
+      "taskId": "093e3feb-aa12-40b2-80a3-a534e9fa8fd5",
+      "author": "u2",
+      "body": "PR 已提，麻烦 review",
+      "createdAt": "2026-11-20T01:00:00.000Z"
+    },
+    {
+      "id": "f5e96cc3-fbf3-4a82-8db7-9a741d85ad4e",
+      "taskId": "a6c6dbec-da46-4774-8095-4bdf61259999",
+      "author": "u2",
+      "body": "已合并",
+      "createdAt": "2026-11-25T14:00:00.000Z"
+    },
+    {
+      "id": "61d55c71-57f3-49f9-89a8-25ee6879c8e5",
+      "taskId": "c639c8f3-da9d-4090-8d0c-b204928f12b3",
+      "author": "u3",
+      "body": "LGTM",
+      "createdAt": "2026-11-11T12:00:00.000Z"
+    },
+    {
+      "id": "44f0f4b7-6768-4eb2-86ee-d4b0b704c859",
+      "taskId": "b8a33084-6607-4bfa-8749-a59873004102",
+      "author": "u2",
+      "body": "已合并",
+      "createdAt": "2026-11-07T20:00:00.000Z"
+    },
+    {
+      "id": "7b394b11-92a2-40ed-89f5-9eb58c552f13",
+      "taskId": "81f26c9a-9e23-437e-8eb8-aa1312931ba4",
+      "author": "u4",
+      "body": "已经复现了",
+      "createdAt": "2026-11-05T04:00:00.000Z"
+    },
+    {
+      "id": "47f48557-1afa-429d-83b9-8a3e8a5cc2cc",
+      "taskId": "1bf1f998-025f-4d51-8cf7-84d712b04233",
+      "author": "u4",
+      "body": "已经复现了",
+      "createdAt": "2026-11-03T21:00:00.000Z"
+    },
+    {
+      "id": "76506f8a-c2ed-4f62-8163-7f802aeab59a",
+      "taskId": "56dad8a0-c261-4af8-8a3a-9aae97aa932b",
+      "author": "u1",
+      "body": "PR 已提，麻烦 review",
+      "createdAt": "2026-11-19T19:00:00.000Z"
+    },
+    {
+      "id": "202ec073-c0ca-46b8-893e-00bde10ed56d",
+      "taskId": "168f2e14-de7b-47e0-8db4-5a00086cad41",
+      "author": "u4",
+      "body": "LGTM",
+      "createdAt": "2026-11-04T20:00:00.000Z"
+    },
+    {
+      "id": "d1d4fc76-62af-4bff-89b3-2777efb59025",
+      "taskId": "b6ab10ed-c32f-4da7-84ce-33c0d1f0c7f0",
+      "author": "u3",
+      "body": "已经复现了",
+      "createdAt": "2026-11-21T01:00:00.000Z"
+    },
+    {
+      "id": "1ff79e4a-8e02-47bf-8d8b-0f329909e601",
+      "taskId": "77471f2d-dea9-4cad-8e03-6ba0b89e2ee1",
+      "author": "u1",
+      "body": "我来看一下",
+      "createdAt": "2026-11-09T01:00:00.000Z"
+    },
+    {
+      "id": "4d01bf24-ccb0-4f44-833d-2d740bb56281",
+      "taskId": "1bf1f998-025f-4d51-8cf7-84d712b04233",
+      "author": "u1",
+      "body": "我来看一下",
+      "createdAt": "2026-11-26T10:00:00.000Z"
+    },
+    {
+      "id": "31d25756-5667-475d-84de-7309e4fc6302",
+      "taskId": "168f2e14-de7b-47e0-8db4-5a00086cad41",
+      "author": "u4",
+      "body": "已合并",
+      "createdAt": "2026-11-16T15:00:00.000Z"
+    },
+    {
+      "id": "68755a6d-d988-4aed-8f06-134c51dfa731",
+      "taskId": "8f38eac2-fc81-4512-8924-58ce3daeb4bb",
+      "author": "u3",
+      "body": "我来看一下",
+      "createdAt": "2026-11-08T20:00:00.000Z"
+    },
+    {
+      "id": "610f363d-f47a-4390-8805-ec8fcf7101b5",
+      "taskId": "7dfe01d3-8ec6-4292-8fe4-ab3801256d55",
+      "author": "u2",
+      "body": "已经复现了",
+      "createdAt": "2026-11-03T20:00:00.000Z"
+    },
+    {
+      "id": "274f76e5-f89a-4206-8090-f63bacc2e0e0",
+      "taskId": "b8a33084-6607-4bfa-8749-a59873004102",
+      "author": "u3",
+      "body": "已经复现了",
+      "createdAt": "2026-11-08T11:00:00.000Z"
+    },
+    {
+      "id": "e42ec601-48b3-453d-894e-c645ba94d832",
+      "taskId": "de5614ef-6379-43e3-858c-383c2a4c4713",
+      "author": "u2",
+      "body": "我来看一下",
+      "createdAt": "2026-11-25T19:00:00.000Z"
+    },
+    {
+      "id": "c06c0d74-70bd-4810-86a1-c09f2fb6b6eb",
+      "taskId": "fa49ffd7-8c55-4a04-8b43-1dbacf32a93e",
+      "author": "u4",
+      "body": "已经复现了",
+      "createdAt": "2026-11-16T09:00:00.000Z"
+    },
+    {
+      "id": "464190b6-a92b-4247-8804-5207af76fbea",
+      "taskId": "9928b4b1-0206-4b42-839d-0879b05cd7c7",
+      "author": "u3",
+      "body": "PR 已提，麻烦 review",
+      "createdAt": "2026-11-25T00:00:00.000Z"
+    },
+    {
+      "id": "22ef4513-9685-4fdc-8537-040e9018aef5",
+      "taskId": "25a60e3c-7be4-49fe-8cf3-b32495f8bc5c",
+      "author": "u3",
+      "body": "LGTM",
+      "createdAt": "2026-11-20T14:00:00.000Z"
+    },
+    {
+      "id": "545f9fcf-4bf8-4b51-8228-c45f3b63cb3e",
+      "taskId": "c639c8f3-da9d-4090-8d0c-b204928f12b3",
+      "author": "u1",
+      "body": "PR 已提，麻烦 review",
+      "createdAt": "2026-11-21T01:00:00.000Z"
+    },
+    {
+      "id": "d62156f5-a713-4272-87d9-34e84ac5ad2e",
+      "taskId": "3636053d-0d7a-4b3b-833f-2d641326160c",
+      "author": "u4",
+      "body": "我来看一下",
+      "createdAt": "2026-11-13T13:00:00.000Z"
+    },
+    {
+      "id": "3e825a3b-e8ae-4e30-88d1-45bcd5552766",
+      "taskId": "093e3feb-aa12-40b2-80a3-a534e9fa8fd5",
+      "author": "u2",
+      "body": "PR 已提，麻烦 review",
+      "createdAt": "2026-11-03T15:00:00.000Z"
+    },
+    {
+      "id": "0a277f72-76b7-4874-8a39-c71bec7e30e0",
+      "taskId": "de8f3422-c974-484b-8ad9-26734cf35124",
+      "author": "u3",
+      "body": "LGTM",
+      "createdAt": "2026-11-23T06:00:00.000Z"
+    },
+    {
+      "id": "63e9c6b0-8137-4c01-88d6-c84a0bf94ffe",
+      "taskId": "f9dcdaf8-bfdc-4299-8740-828a664d184c",
+      "author": "u1",
+      "body": "PR 已提，麻烦 review",
+      "createdAt": "2026-11-06T18:00:00.000Z"
+    },
+    {
+      "id": "4df03bf1-e377-4b0a-82e2-da7310f86844",
+      "taskId": "bc9a91a8-9b5c-49ac-84a3-5a138acaece0",
+      "author": "u4",
+      "body": "Need more info",
+      "createdAt": "2026-11-22T16:00:00.000Z"
+    },
+    {
+      "id": "930cc203-b7be-47ee-8294-48d628e5199b",
+      "taskId": "fa873dc0-0c9f-42c5-88a8-d992044b98fc",
+      "author": "u2",
+      "body": "PR 已提，麻烦 review",
+      "createdAt": "2026-11-28T10:00:00.000Z"
+    }
+  ],
+  "users": [
+    {
+      "id": "u1",
+      "name": "林晓"
+    },
+    {
+      "id": "u2",
+      "name": "周岩"
+    },
+    {
+      "id": "u3",
+      "name": "Maya Chen"
+    },
+    {
+      "id": "u4",
+      "name": "陈一帆"
+    }
+  ]
+}
