@@ -34,6 +34,7 @@ export function applyEvent(tasks, event) {
 export function renderCard(task) {
   return `<article class="card" draggable="true" data-id="${esc(task.id)}">
     <h3>${esc(task.title)}</h3>
+    ${task.labels?.length ? `<div class="labels">${task.labels.map(label => `<span class="label">${esc(label)}</span>`).join('')}</div>` : ''}
     <footer>${task.assigneeName ? `<span class="who">${esc(task.assigneeName)}</span>` : ''}${task.due ? `<span class="due">${esc(formatDue(task.due))}</span>` : ''}</footer>
   </article>`;
 }

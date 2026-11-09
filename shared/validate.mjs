@@ -29,13 +29,18 @@ function check(input) {
     if (input.due !== null && !(typeof input.due === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(input.due))) throw new ValidationError('字段 due 不合法。');
     out.due = input.due;
   }
+  if ('labels' in input) {
+    // TODO: 标签名的长度和字符限制还没定
+    if (!Array.isArray(input.labels)) throw new ValidationError('字段 labels 不合法。');
+    out.labels = input.labels;
+  }
   return out;
 }
 
 export function validateNew(input) {
   const task = check(input);
   if (!task.title) throw new ValidationError('任务需要标题。');
-  return { description: '', status: 'todo', assignee: null, due: null, ...task };
+  return { description: '', status: 'todo', assignee: null, due: null, labels: [], ...task };
 }
 
 export function validatePatch(input) {
