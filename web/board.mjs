@@ -1,5 +1,5 @@
 // The board's logic, without the DOM: columns, what a drag sends, how live events change the list, card markup.
-import { formatDue } from '../shared/dates.mjs';
+import { formatDue, isOverdue } from '../shared/dates.mjs';
 
 export const COLUMNS = [
   { id: 'todo', title: '待办' },
@@ -31,9 +31,12 @@ export function applyEvent(tasks, event) {
 }
 
 /** One card on the board. */
-export function renderCard(task) {
+export function renderCard(task, now = new Date()) {
+  const due = task.due ? `<span class="due ${isOverdue(task.due, now) ? 'overdue' : ''}">${esc(formatDue(task.due, now))}</span>` : '';
+  const comments = task.comments?.length ? `<span class="count" title="评论">${task.comments.length}</span>` : '';
+  const files = task.attachments?.length ? `<span class="count files" title="附件">${task.attachments.length}</span>` : '';
   return `<article class="card" draggable="true" data-id="${esc(task.id)}">
     <h3>${esc(task.title)}</h3>
-    <footer>${task.assigneeName ? `<span class="who">${esc(task.assigneeName)}</span>` : ''}${task.due ? `<span class="due">${esc(formatDue(task.due))}</span>` : ''}</footer>
+    <footer>${task.assigneeName ? `<span class="who">${esc(task.assigneeName)}</span>` : ''}${due}${comments}${files}</footer>
   </article>`;
 }
